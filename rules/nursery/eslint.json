@@ -2,6 +2,7 @@
   "rules": {
     "eslint/no-undef": ["off"],
     "eslint/no-restricted-exports": ["off"],
-    "eslint/no-useless-assignment": ["off"]
+    "eslint/no-useless-assignment": ["off"],
+    "eslint/no-unreachable-loop": ["error"]
   }
 }

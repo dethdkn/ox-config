@@ -47,7 +47,6 @@
     "eslint/prefer-numeric-literals": ["error"],
     "eslint/prefer-object-has-own": ["error"],
     "eslint/prefer-object-spread": ["error"],
-    "eslint/prefer-promise-reject-errors": ["error"],
     "eslint/prefer-rest-params": ["error"],
     "eslint/prefer-spread": ["error"],
     "eslint/prefer-template": ["error"],
@@ -67,6 +66,8 @@
     "eslint/prefer-const": ["error"],
     "eslint/object-shorthand": ["error"],
     "eslint/func-name-matching": ["error"],
-    "eslint/prefer-named-capture-group": ["error"]
+    "eslint/prefer-named-capture-group": ["error"],
+    "eslint/id-denylist": ["error"],
+    "eslint/one-var": ["error"]
   }
 }

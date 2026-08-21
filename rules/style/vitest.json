@@ -51,6 +51,7 @@
     "vitest/no-restricted-vi-methods": ["error"],
     "vitest/prefer-importing-vitest-globals": ["error"],
     "vitest/prefer-todo": ["error"],
-    "vitest/require-top-level-describe": ["error"]
+    "vitest/require-top-level-describe": ["error"],
+    "vitest/padding-around-test-blocks": ["error"]
   }
 }

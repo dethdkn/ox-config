@@ -1,6 +1,7 @@
 {
   "rules": {
     "node/callback-return": ["error"],
+    "node/exports-style": ["off"],
     "node/global-require": ["error"],
     "node/no-exports-assign": ["error"],
     "node/no-mixed-requires": ["error"],

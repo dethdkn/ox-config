@@ -11,6 +11,7 @@
     "harlanzw/link-trailing-slash": "off",
     "harlanzw/nuxt-await-navigate-to": "error",
     "harlanzw/nuxt-no-random": "error",
+    "harlanzw/nuxt-no-redundant-component-imports": "error",
     "harlanzw/nuxt-no-redundant-import-meta": "error",
     "harlanzw/nuxt-no-side-effects-in-async-data-handler": "error",
     "harlanzw/nuxt-no-side-effects-in-setup": "error",

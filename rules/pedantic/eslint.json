@@ -31,6 +31,7 @@
     "eslint/radix": ["error"],
     "eslint/require-await": ["error"],
     "eslint/sort-vars": ["off"],
-    "eslint/symbol-description": ["error"]
+    "eslint/symbol-description": ["error"],
+    "eslint/prefer-promise-reject-errors": ["off"]
   }
 }
