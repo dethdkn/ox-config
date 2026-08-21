@@ -67,7 +67,7 @@
     "eslint/object-shorthand": ["error"],
     "eslint/func-name-matching": ["error"],
     "eslint/prefer-named-capture-group": ["error"],
-    "eslint/id-denylist": ["error"],
-    "eslint/one-var": ["error"]
+    "eslint/id-denylist": ["off"],
+    "eslint/one-var": ["off"]
   }
 }
