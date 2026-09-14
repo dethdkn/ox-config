@@ -43,17 +43,17 @@
   "dependencies": {
     "@nuxt/eslint-plugin": "^1.17.0",
     "eslint-plugin-antfu": "^3.2.3",
-    "eslint-plugin-harlanzw": "^0.20.0",
-    "eslint-plugin-regexp": "^3.2.0",
+    "eslint-plugin-harlanzw": "^0.21.1",
+    "eslint-plugin-regexp": "^3.3.0",
     "eslint-plugin-security": "^4.0.1",
-    "oxfmt": "^0.64.0",
-    "oxlint": "^1.79.0",
+    "oxfmt": "^0.68.0",
+    "oxlint": "^1.83.0",
     "oxlint-tsgolint": "^7.0.2001"
   },
   "devDependencies": {
-    "bumpp": "^12.2.1",
+    "bumpp": "^12.3.0",
     "typescript": "^7.0.2",
-    "vue": "^3.5.41"
+    "vue": "^3.5.42"
   },
-  "packageManager": "bun@1.4.0"
+  "packageManager": "bun@1.4.2"
 }
