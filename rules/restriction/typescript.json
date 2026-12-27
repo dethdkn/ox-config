@@ -8,7 +8,6 @@
     "typescript/no-explicit-any": ["error"],
     "typescript/no-import-type-side-effects": ["error"],
     "typescript/no-namespace": ["error"],
-    "typescript/no-non-null-asserted-nullish-coalescing": ["error"],
     "typescript/no-non-null-assertion": ["error"],
     "typescript/no-require-imports": ["error"],
     "typescript/no-restricted-types": ["off"],

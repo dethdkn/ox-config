@@ -9,7 +9,6 @@
     "unicorn/no-length-as-slice-end": ["error"],
     "unicorn/no-magic-array-flat-depth": ["error"],
     "unicorn/no-process-exit": ["error"],
-    "unicorn/no-useless-error-capture-stack-trace": ["error"],
     "unicorn/prefer-modern-math-apis": ["error"],
     "unicorn/prefer-node-protocol": ["off"],
     "unicorn/prefer-number-properties": ["error"],

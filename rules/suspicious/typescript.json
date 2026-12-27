@@ -11,6 +11,10 @@
     "typescript/no-unsafe-type-assertion": ["error"],
     "typescript/consistent-return": ["error"],
     "typescript/no-unnecessary-type-conversion": ["error"],
-    "typescript/no-unnecessary-type-parameters": ["error"]
+    "typescript/no-unnecessary-type-parameters": ["error"],
+    "typescript/no-generated-empty-object-type": ["error"],
+    "typescript/no-unsafe-class-instance-assignment": ["error"],
+    "typescript/no-unsafe-enum-assignment": ["error"],
+    "typescript/no-non-null-asserted-nullish-coalescing": ["error"]
   }
 }

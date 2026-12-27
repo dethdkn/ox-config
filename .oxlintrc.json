@@ -46,6 +46,7 @@
     "./rules/suspicious/unicorn.json",
     "./rules/suspicious/oxc.json",
     "./rules/suspicious/import.json",
+    "./rules/suspicious/node.json",
     "./rules/suspicious/promise.json",
     "./rules/suspicious/vitest.json",
     "./rules/suspicious/vue.json",

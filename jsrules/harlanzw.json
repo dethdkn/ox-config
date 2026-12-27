@@ -18,7 +18,9 @@
     "harlanzw/nuxt-no-unsafe-date": "error",
     "harlanzw/nuxt-prefer-navigate-to-over-router-push-replace": "error",
     "harlanzw/nuxt-prefer-nuxt-link-over-router-link": "error",
+    "harlanzw/nuxt-ui-no-restyle": "error",
     "harlanzw/nuxt-ui-prefer-shorthand-css": "error",
+    "harlanzw/vue-no-dynamic-tailwind-classes": "error",
     "harlanzw/vue-no-faux-composables": "error",
     "harlanzw/vue-no-nested-reactivity": "error",
     "harlanzw/vue-no-passing-refs-as-props": "off",
@@ -27,6 +29,8 @@
     "harlanzw/vue-no-torefs-on-props": "error",
     "harlanzw/vue-no-resolve-component-in-composables": "error",
     "harlanzw/vue-no-unresolvable-define-emits": "error",
-    "harlanzw/vue-require-composable-prefix": "error"
+    "harlanzw/vue-prefer-theme-tokens": "off",
+    "harlanzw/vue-require-composable-prefix": "error",
+    "harlanzw/vue-valid-tailwind-classes": "off"
   }
 }

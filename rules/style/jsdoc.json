@@ -2,6 +2,10 @@
   "rules": {
     "jsdoc/no-blank-blocks": ["error"],
     "jsdoc/require-throws-description": ["error"],
-    "jsdoc/require-yields-description": ["error"]
+    "jsdoc/require-yields-description": ["error"],
+    "jsdoc/no-bad-blocks": ["error"],
+    "jsdoc/require-asterisk-prefix": ["error"],
+    "jsdoc/require-hyphen-before-param-description": ["error"],
+    "jsdoc/require-template-description": ["error"]
   }
 }
